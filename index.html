@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Walace Ricardo — portfólio pessoal, marketing digital, design e criação de conteúdo.">
+<title>Walace Ricardo | Criatividade, Design & Conteúdo</title>
+<link rel="icon" type="image/png" href="images/fav-logo.png">
+<link rel="apple-touch-icon" href="images/fav-logo.png">
+<style>
+:root{--blue:#17408B;--red:#C9082A;--ink:#121722;--muted:#667085;--bg:#f3f5f8;--white:#fff;--line:#e5e9f0;--soft:#edf3ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}a:hover{color:var(--red)}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;padding:10px 0}
+.brand{font-size:1.15rem;font-weight:950;letter-spacing:-.06em;color:var(--blue)}.brand span{color:var(--red)}
+.navlinks{display:flex;flex-wrap:wrap;gap:8px clamp(12px,3vw,28px);font-size:.85rem;font-weight:750;color:#4b5565}
+.menu-cta{background:var(--red);color:#fff;padding:9px 16px;border-radius:999px;font-weight:850;font-size:.82rem;white-space:nowrap}
+section{margin:26px 0}.hero{margin-top:28px;display:grid;grid-template-columns:1.35fr .65fr;gap:18px}
+.hero-main{background:var(--blue);color:white;border-radius:28px;padding:clamp(28px,5vw,58px);min-height:370px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;position:relative}
+.hero-main:after{content:"";position:absolute;right:-115px;top:-115px;width:330px;height:330px;border:1px solid #ffffff30;border-radius:50%;box-shadow:0 0 0 40px #ffffff08,0 0 0 80px #ffffff06}
+.eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:900;opacity:.8}
+.dream-highlight{display:inline-block;position:relative;z-index:1;margin:14px 0 2px;padding:12px 16px;border-left:4px solid #ff536c;background:#ffffff16;border-radius:0 12px 12px 0;color:#fff;font-size:clamp(1rem,2.4vw,1.28rem);font-weight:900;letter-spacing:-.025em;max-width:fit-content}
+h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:.98;letter-spacing:-.075em;margin:18px 0 15px}
+.hero-main p{max-width:560px;color:#e3ebff;margin:0;font-size:1.02rem}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px;position:relative;z-index:1}
+.btn{padding:11px 17px;border-radius:999px;font-size:.86rem;font-weight:850;display:inline-flex;align-items:center;justify-content:center}
+.btn-light{background:#fff;color:var(--blue)}.btn-outline{border:1px solid #ffffff75;color:#fff}
+.profile-panel{border-radius:28px;background:white;border:1px solid var(--line);padding:15px;display:flex;flex-direction:column;gap:12px}
+.profile-photo{width:210px;height:210px;max-width:100%;object-fit:cover;object-position:center 35%;border-radius:50%;margin:8px auto;display:block;border:5px solid #edf3ff;box-shadow:0 0 0 3px var(--blue)}
+.profile-caption{padding:4px 8px 8px}.profile-caption strong{display:block;font-size:1.12rem;letter-spacing:-.03em}.profile-caption span{font-size:.82rem;color:var(--muted)}
+.block{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,34px);margin:18px 0}
+.section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:22px}
+.section-title .eyebrow{color:var(--red);opacity:1}.section-title h2{font-size:clamp(1.55rem,3vw,2.15rem);letter-spacing:-.06em;line-height:1.1;margin:7px 0 0}
+.section-title p{margin:0;color:var(--muted);font-size:.84rem}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.feature{padding:23px;border-radius:18px;background:var(--soft);border:1px solid #e0e9ff}.feature.red{background:#fff0f2;border-color:#ffe0e5}
+.feature .number{font-size:.72rem;font-weight:900;letter-spacing:.15em;color:var(--red)}.feature h3{font-size:1.2rem;letter-spacing:-.04em;margin:9px 0}.feature p{color:#596477;font-size:.91rem;margin:0}
+.experience{border-left:4px solid var(--red);padding:4px 0 4px 22px}.experience-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 12px}.period{font-size:.76rem;font-weight:900;color:var(--red);letter-spacing:.08em}
+.experience h3{font-size:1.35rem;letter-spacing:-.04em;margin:8px 0 2px}.company{font-weight:900;color:var(--blue)}.experience p{color:#596477;font-size:.94rem;max-width:850px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{padding:5px 10px;border-radius:8px;background:#f6f8fb;border:1px solid var(--line);font-size:.75rem;font-weight:800;color:#4b5565}
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.simple-card{padding:20px;border:1px solid var(--line);border-radius:17px;background:#fafbfd}.simple-card small{color:var(--red);font-weight:900}.simple-card h3{font-size:1rem;line-height:1.35;margin:8px 0}.simple-card p{color:var(--muted);font-size:.83rem;margin:0}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}.skill{display:grid;gap:7px}.skill-name{display:flex;justify-content:space-between;font-size:.84rem;font-weight:800}.bar{height:6px;background:#edf0f5;border-radius:20px;overflow:hidden}.bar span{height:100%;display:block;background:linear-gradient(90deg,var(--blue),var(--red));border-radius:20px}
+.slider-shell{position:relative}.post-slider{display:grid;grid-auto-columns:calc((100% - 40px)/3);grid-auto-flow:column;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:2px;scrollbar-width:thin;padding:3px 2px 15px}
+.post{scroll-snap-align:start;border:1px solid var(--line);background:#fff;border-radius:18px;overflow:hidden;min-width:0}
+.post-image{aspect-ratio:4/5;background:linear-gradient(135deg,#17408b,#c9082a);display:flex;align-items:center;justify-content:center;color:#ffffffb8;font-size:.82rem;font-weight:850;letter-spacing:.08em;text-align:center;padding:20px}
+.post-image img{width:100%;height:100%;object-fit:cover;display:block}.post-body{padding:16px}.post-body small{color:var(--red);font-weight:900;font-size:.7rem;letter-spacing:.12em}.post-body h3{margin:6px 0;font-size:1rem;line-height:1.35}.post-body p{margin:0;color:var(--muted);font-size:.8rem}
+.slider-controls{display:flex;gap:8px;flex-shrink:0}.slider-controls button{border:1px solid var(--line);background:white;border-radius:50%;width:38px;height:38px;font-size:1.1rem;cursor:pointer;color:var(--blue)}
+.behance-btn{background:var(--red);color:white}.behance-btn:hover{background:#a90623;color:#fff}.contact{background:var(--ink);color:white}.contact .section-title .eyebrow{color:#ff647d}.contact .section-title p{color:#bac2cf}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-note{color:#bac2cf;font-size:.92rem;max-width:520px}.contact-link{display:block;border-top:1px solid #353d4b;padding:13px 0;color:white;font-weight:750;overflow-wrap:anywhere}
+footer{padding:24px 0 38px;color:var(--muted);font-size:.78rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.social-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:22px;padding:13px 18px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.social-label{font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.social-links{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.social-link{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;font-weight:800;color:var(--blue);background:#f9fafc;transition:.15s}
+.social-link:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn-whatsapp{background:#168b50;color:#fff}.btn-whatsapp:hover{background:#106d3e;color:#fff}
+.btn-pdf{background:#fff;color:var(--blue);border:1px solid #ffffff90}
+.contact-actions{display:flex;justify-content:center;align-items:stretch;gap:12px;flex-wrap:wrap;margin:30px auto 0;max-width:850px}
+.contact-actions .btn{flex:1 1 220px;min-height:48px;padding:12px 18px;border-radius:12px;font-size:.82rem;font-weight:850;letter-spacing:.025em;text-align:center;box-shadow:none;transition:background .15s,border-color .15s,color .15s}
+.contact-actions .btn-whatsapp{background:#168b50;color:#fff;border:1px solid #168b50}
+.contact-actions .btn-whatsapp:hover{background:#106d3e;border-color:#106d3e;color:#fff}
+.contact-actions .behance-btn{background:var(--red);color:#fff;border:1px solid var(--red)}
+.contact-actions .behance-btn:hover{background:#a90623;border-color:#a90623;color:#fff}
+.contact-actions .btn-pdf{background:transparent;color:#fff;border:1px solid #687080}
+.contact-actions .btn-pdf:hover{background:#fff;color:var(--ink);border-color:#fff}
+.experience-instagram{display:inline-flex;align-items:center;justify-content:center;margin-top:17px;padding:9px 15px;border:1px solid #d9e2f3;border-radius:999px;background:#f7f9fd;color:var(--blue);font-size:.78rem;font-weight:850;letter-spacing:.035em;transition:.15s}
+.experience-instagram:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media(max-width:600px){.contact-actions{gap:9px}.contact-actions .btn{flex-basis:100%}}
+.profile-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 5px 8px}
+.profile-fact{background:#f6f8fb;border:1px solid var(--line);border-radius:12px;padding:10px 11px;min-width:0}
+.profile-fact strong{display:block;color:var(--blue);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px;overflow-wrap:break-word}
+.profile-fact span{display:block;color:#4b5565;font-size:.78rem;line-height:1.4;word-break:normal;overflow-wrap:break-word}
+.profile-fact.wide{grid-column:1/-1}
+.experience-list{display:grid;gap:22px;margin-top:30px;padding-top:25px;border-top:1px solid var(--line)}
+.experience-list h3{font-size:1.1rem;margin:0 0 16px;letter-spacing:-.035em}
+.experience-list .experience{padding-bottom:3px}
+.certificate-btn{display:inline-flex;margin-top:13px;padding:8px 13px;border-radius:999px;background:var(--blue);color:#fff;font-size:.76rem;font-weight:850}
+.certificate-btn:hover{color:#fff;background:var(--red)}
+.post-image{position:relative}
+.post-image:has(img){padding:0}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.profile-panel{display:grid;grid-template-columns:150px 1fr;align-items:center}.profile-photo{width:125px;height:125px}.cards-3{grid-template-columns:1fr 1fr}.post-slider{grid-auto-columns:calc((100% - 20px)/2)}}
+@media(max-width:560px){
+  .wrap{width:calc(100% - 22px)}
+  .nav{min-height:66px;padding:10px 0}
+  .navlinks{order:3;width:100%;justify-content:center;padding:4px 0 6px;font-size:.78rem}
+  h1{letter-spacing:-.04em;line-height:1.02}
+  .menu-cta{font-size:.75rem}
+  .hero-main{min-height:330px;border-radius:21px}
+  .profile-panel{display:flex;flex-direction:column;align-items:center;border-radius:21px}
+  .profile-photo{width:112px;height:112px}
+  .profile-caption{width:100%;text-align:center}
+  .profile-facts{width:100%;grid-template-columns:1fr;padding:0 2px 6px}
+  .profile-fact span{font-size:.82rem}
+  .block{padding:20px;border-radius:20px}
+  .about-grid,.skills,.contact-grid{grid-template-columns:1fr}
+  .cards-3{grid-template-columns:1fr}
+  .section-title{align-items:flex-start}
+  .section-title p{display:none}
+  .post-slider{grid-auto-columns:85%}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">WALACE<span>.</span></a>
+    <nav class="navlinks" aria-label="Menu principal">
+      <a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#portfolio">Posts</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="menu-cta" href="#contato">Vamos conversar ↗</a>
+  </div>
+</header>
+<main class="wrap" id="inicio">
+  <div class="social-top" aria-label="Redes sociais">
+    <span class="social-label">Encontre-me nas redes</span>
+    <nav class="social-links" aria-label="Redes sociais de Walace Ricardo">
+      <a class="social-link" href="https://x.com/lacera92" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
+      <a class="social-link" href="https://www.instagram.com/walace_r" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <a class="social-link" href="https://www.linkedin.com/in/walacericardo92/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </nav>
+  </div>
+  <section class="hero">
+    <div class="hero-main">
+      <div class="eyebrow">Marketing · Design · Conteúdo digital</div>
+      <div class="dream-highlight">Mais de 12 anos de experiência</div>
+      <h1>Walace<br>Ricardo<span style="color:#ff536c">.</span></h1>
+      <p>Crio ideias, conteúdo e experiências digitais que conectam marcas e pessoas. Criatividade com visão estratégica, paixão por comunicação, esportes e cultura pop.</p>
+      <div class="hero-actions"><a class="btn btn-light" href="#portfolio">Ver posts em destaque ↓</a><a class="btn btn-outline" href="#sobre">Conheça meu perfil</a><a class="btn btn-whatsapp" href="https://wa.me/5513996176257?text=Ol%C3%A1%21%20Vi%20seu%20portf%C3%B3lio%20e%20tenho%20interesse%20em%20conversar%20sobre%20uma%20oportunidade." target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp ↗</a></div>
+    </div>
+    <aside class="profile-panel">
+      <!-- FOTO DE PERFIL: substitua o arquivo images/foto-perfil.jpg pela sua nova imagem. -->
+      <img class="profile-photo" src="images/foto-perfil.jpg" alt="Foto de perfil de Walace Ricardo">
+      <div class="profile-caption"><strong>Walace Ricardo</strong><span>Creative · Digital · Content</span></div>
+      <div class="profile-facts" aria-label="Informações pessoais e profissionais">
+        <div class="profile-fact"><strong>Idade</strong><span>34 anos</span></div>
+        <div class="profile-fact wide"><strong>Localização</strong><span>São Vicente - SP</span></div>
+        <div class="profile-fact"><strong>Estado civil</strong><span>Casado, 3 filhos</span></div>
+        <div class="profile-fact"><strong>Experiência</strong><span>Mais de 10 anos</span></div>
+        <div class="profile-fact"><strong>Disponibilidade</strong><span>Remoto ou presencial</span></div>
+        <div class="profile-fact"><strong>Contratação</strong><span>PJ ou CLT</span></div>
+        <div class="profile-fact wide"><strong>Setup</strong><span>Windows 10 Pro · SSD · Ryzen 5 · GeForce GTX 1650 · 20 GB RAM</span></div>
+        <div class="profile-fact wide"><strong>Soft skills</strong><span>Criatividade · Colaboração · Flexibilidade</span></div>
+        <div class="profile-fact wide"><strong>Interesses</strong><span>Ciências humanas, esportes (futebol e NBA), cultura geek e pop, cinema, séries e games.</span></div>
+      </div>
+    </aside>
+  </section>
+
+  <section class="block" id="sobre">
+    <div class="section-title"><div><div class="eyebrow">Um pouco sobre mim</div><h2>Comunicação com personalidade.</h2></div><p>Perfil criativo e colaborativo</p></div>
+    <div class="about-grid">
+      <article class="feature"><div class="number">01 / PERFIL</div><h3>Ideias que viram conteúdo</h3><p>Atuação em comunicação, design e marketing digital, unindo repertório visual, criatividade e estratégia para desenvolver conteúdos relevantes.</p></article>
+      <article class="feature red"><div class="number">02 / INTERESSES</div><h3>Esporte, cultura pop e digital</h3><p>Interesse por NBA, futebol, universo geek e cultura pop, temas que alimentam meu repertório criativo e minha forma de comunicar.</p></article>
+    </div>
+  </section>
+
+  <section class="block" id="experiencia">
+    <div class="section-title"><div><div class="eyebrow">Trajetória</div><h2>Experiência profissional</h2></div><p>2025 — 2026</p></div>
+    <div class="experience-list">
+      <article class="experience">
+        <div class="experience-top"><span class="period">2025 — 2026</span><span class="period">Instagram · Conteúdo digital</span></div>
+        <h3>Criador de Conteúdo & Administrador Principal</h3><div class="company">RESENHA NBA</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2025 — 2026</span><span class="period">Conteúdo digital</span></div>
+        <h3>Content Manager</h3><div class="company">SITE NOITE DE COPA</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2019 — 2026</span><span class="period">Empreendedorismo</span></div>
+        <h3>CEO e Marketing</h3><div class="company">CHUVINHA DE PAPEL</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2024 — 2025</span><span class="period">Agência</span></div>
+        <h3>Social Media e Designer</h3><div class="company">SUMMER COMUNICAÇÃO</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2024 — 2025</span><span class="period">Freelancer</span></div>
+        <h3>Direção de Arte</h3><div class="company">DX RACER BRASIL</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2024 — 2025</span><span class="period">Freelancer · Adm</span></div>
+        <h3>Direção de Arte e Criação de Conteúdo</h3><div class="company">ATLANTA HAWKS BRASIL (página de fãs)</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2018 — 2020</span><span class="period">Agência</span></div>
+        <h3>Analista de Marketing Digital</h3><div class="company">AGÊNCIA MOOD MARKETING</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2015 — 2016</span><span class="period">Marketing</span></div>
+        <h3>Assistente de Marketing</h3><div class="company">CAMPEONATO BRASILEIRO DE MOTOVELOCIDADE · MOTO1000GP</div>
+      </article>
+      <article class="experience">
+        <div class="experience-top"><span class="period">2014 — 2015</span><span class="period">Marketing e mídia</span></div>
+        <h3>Marketing e Mídia</h3><div class="company">FÓRMULA TRUCK · CATEGORIA DE AUTOMOBILISMO</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="formacao">
+    <div class="section-title"><div><div class="eyebrow">Conhecimento</div><h2>Formação & certificações</h2></div></div>
+    <div class="cards-3">
+      <article class="simple-card"><small>2010 — 2013</small><h3>Bacharel em Propaganda e Marketing</h3><p>UNIP · Universidade Paulista</p><a class="certificate-btn" href="images/unip.jpg" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a></article>
+      <article class="simple-card"><small>2008 — 2009</small><h3>Técnico em Informática</h3><p>ETEC Dr. Ruth Cardoso · Centro Paula Souza</p></article>
+      <article class="simple-card"><small>CERTIFICADO</small><h3>Lógica com JavaScript</h3><p>Alura</p><a class="certificate-btn" href="https://cursos.alura.com.br/certificate/95b3be49-7145-4a71-947d-b2fdce7edc2a?lang" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a></article>
+      <article class="simple-card"><small>CERTIFICADO</small><h3>Mobile Marketing</h3><p>FIAP</p><a class="certificate-btn" href="https://on.fiap.com.br/pluginfile.php/1/local_nanocourses/certificado_nanocourse/131896/d63705e7d72c46616de95e7e39a4733e/certificado.png" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a></article>
+      <article class="simple-card"><small>CERTIFICADO</small><h3>User Experience</h3><p>FIAP</p><a class="certificate-btn" href="https://on.fiap.com.br/pluginfile.php/1/local_nanocourses/certificado_nanocourse/129757/38be5117cc9e5c2a607937d5964bbbf4/certificado.png" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a></article>
+      <article class="simple-card"><small>CERTIFICADO</small><h3>Mídia OOH</h3><p>Eletromidia</p><a class="certificate-btn" href="https://eletromidia.thinkific.com/certificates/sowu7uv0d5" target="_blank" rel="noopener noreferrer">Ver certificado ↗</a></article>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="section-title"><div><div class="eyebrow">Meu repertório</div><h2>Ferramentas & habilidades</h2></div></div>
+    <div class="skills">
+      <div class="skill"><div class="skill-name"><span>Adobe Illustrator</span><span>90%</span></div><div class="bar"><span style="width:90%"></span></div></div>
+      <div class="skill"><div class="skill-name"><span>Adobe Photoshop</span><span>70%</span></div><div class="bar"><span style="width:70%"></span></div></div>
+      <div class="skill"><div class="skill-name"><span>WordPress / Front-End</span><span>70%</span></div><div class="bar"><span style="width:70%"></span></div></div>
+      <div class="skill"><div class="skill-name"><span>Premiere Pro / CapCut</span><span>60%</span></div><div class="bar"><span style="width:60%"></span></div></div>
+      <div class="skill"><div class="skill-name"><span>Meta Ads / Google Ads</span><span>60%</span></div><div class="bar"><span style="width:60%"></span></div></div>
+      <div class="skill"><div class="skill-name"><span>After Effects</span><span>40%</span></div><div class="bar"><span style="width:40%"></span></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="portfolio">
+    <div class="section-title"><div><div class="eyebrow">Portfólio / Conteúdo</div><h2>Posts em destaque</h2></div><div class="slider-controls"><button type="button" aria-label="Posts anteriores" onclick="slidePosts(-1)">‹</button><button type="button" aria-label="Próximos posts" onclick="slidePosts(1)">›</button></div></div>
+    <div class="slider-shell"><div class="post-slider" id="postSlider">
+      <article class="post"><div class="post-image" id="postImg1">COLE A URL DA IMAGEM 1</div><div class="post-body"><small>POST 01</small><h3>Post Hawks Brasil /Divulgação Playoffs</h3><p>Social Media para Atlanta Hawks BR.</p></div></article>
+      <article class="post"><div class="post-image" id="postImg2">COLE A URL DA IMAGEM 2</div><div class="post-body"><small>POST 02</small><h3>Pôster / Lance Livre Instagram</h3><p>Pôster especial sobre o Nets.</p></div></article>
+      <article class="post"><div class="post-image" id="postImg3">COLE A URL DA IMAGEM 3</div><div class="post-body"><small>POST 03</small><h3>Arte Collab com Camisa 23</h3><p>Pôster comemorando 800 ast do Trae.</p></div></article>
+      <article class="post"><div class="post-image" id="postImg4">COLE A URL DA IMAGEM 4</div><div class="post-body"><small>POST 04</small><h3>Pôster para redes sociais</h3><p>Arte divulgada na NBA Finals.</p></div></article>
+      <article class="post"><div class="post-image" id="postImg5">COLE A URL DA IMAGEM 5</div><div class="post-body"><small>POST 05</small><h3>Arte para Social Media</h3><p>Post para o Atlanta Hawks BR.</p></div></article>
+    </div></div>
+  </section>
+
+  <section class="block contact" id="contato">
+    <div class="section-title"><div><div class="eyebrow">Entre em contato</div><h2>Vamos criar algo juntos?</h2></div><p>Oportunidades · Projetos · Parcerias</p></div>
+    <div class="contact-grid"><p class="contact-note">Estou aberto a novas oportunidades e projetos criativos. Entre em contato para conversarmos.</p><div><a class="contact-link" href="mailto:walacericardo92@gmail.com">walacericardo92@gmail.com ↗</a></div></div>
+    <div class="contact-actions">
+      <a class="btn btn-whatsapp" href="https://wa.me/5513996176257?text=Ol%C3%A1%21%20Vi%20seu%20portf%C3%B3lio%20e%20tenho%20interesse%20em%20conversar%20sobre%20uma%20oportunidade." target="_blank" rel="noopener noreferrer">WHATSAPP ↗</a>
+      <a class="btn behance-btn" href="https://www.behance.net/walacericardo92" target="_blank" rel="noopener noreferrer">PORTFÓLIO NO BEHANCE ↗</a>
+      <!-- SUBSTITUA O VALOR DE href PELO LINK PUBLICO DO SEU CURRICULO EM PDF -->
+      <a class="btn btn-pdf" href="images/CV_Walace_2026.pdf" target="_blank" rel="noopener noreferrer" aria-label="Baixar currículo em PDF">BAIXAR CURRÍCULO PDF ↓</a>
+    </div>
+  </section>
+  <footer><span>© 2026 Walace Ricardo</span><span>Currículo Online do Walace</span></footer>
+</main>
+<script>
+// PORTFÓLIO: insira abaixo os links diretos das imagens dos 5 posts em destaque.
+// Exemplo: "https://seudominio.com/imagens/post-01.jpg"
+// A ordem das URLs corresponde aos cards POST 01, POST 02, POST 03, POST 04 e POST 05.
+const postImageURLs = [
+  "images/01.jpg",
+  "images/02.jpg",
+  "images/03.jpg",
+  "images/04.jpg",
+  "images/05.jpg"
+];
+postImageURLs.forEach((url,index)=>{
+  if(url.trim() && !url.startsWith("COLE_AQUI_")){
+    const holder=document.getElementById("postImg"+(index+1));
+    holder.innerHTML='<img src="'+url.replace(/"/g,'&quot;')+'" alt="Imagem do post '+(index+1)+'">';
+  }
+});
+function slidePosts(direction){
+  const slider=document.getElementById("postSlider");
+  const card=slider.querySelector(".post");
+  if(card) slider.scrollBy({left:direction*(card.getBoundingClientRect().width+20),behavior:"smooth"});
+}
+</script>
+</body>
+</html>
